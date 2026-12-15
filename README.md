@@ -1,2 +1,8 @@
-# RL_mp
-RL mini projects
+
+
+1- Bandit Problem
+  - The agent's memory is the average reward from one arm
+  - Learning rule: new estimate= old estimate + step size x (target - old estimate)
+  - e-greedy algorithm
+      * With probability e choose a new arm
+      * With probability 1-e choose the arm with the largest average reward
